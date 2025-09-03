@@ -8,7 +8,7 @@ import Navbar from "./components/Navbar";
 function App() {
   return (
     <Router>
-      <Navbar />   {/* 👈 Add navbar here */}
+      <Navbar /> 
       <Routes>
         <Route path="/" element={<Login />} />
         <Route path="/menu" element={<Menu />} />
